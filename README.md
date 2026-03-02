@@ -34,8 +34,6 @@ While this framework is universal, this repository demonstrates its application 
 You can view the full interactive design, including Low-Fidelity wireframes and High-Fidelity prototypes, here:
 [**Figma: To-do Vs To-know Framework**](https://www.figma.com/design/L3AP4fwStPLG2YmVMjdkzC/To-do-Vs-To-know-Framework?node-id=248-3007&p=f&t=BdNDRETUm0bLhGfY-0)
 
-### 📸 Framework Preview
-![Figma Design Screenshot](./figma-screenshot.png)
 
 ---
 *Created to bridge the gap between complex data and human intent.*
